@@ -1,6 +1,8 @@
 # catch_pkmn
 マウスドラッグの慣性移動で敵の猛攻を回避し、2軸チャージ投射でターゲットを捕獲する2Dアクションゲーム
 
+🎮 [ブラウザでプレイ](https://s1320009.github.io/catch_pkmn/)（インストール不要）
+
 ▶ [プレイ動画を見る](https://drive.google.com/file/d/11YenTW8WPDx9_r2t9pRa3Oz-6ZJA_T-h/view)
 
 ## 📌 概要（Overview）
